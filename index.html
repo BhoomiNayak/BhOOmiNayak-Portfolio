@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhoomi Nayak — AI Engineer & Backend Developer</title>
+    <meta name="description" content="Portfolio of Bhoomi Prashanth Nayak — Building production AI systems and backend infrastructure.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Grain Texture Overlay -->
+    <div class="grain-overlay"></div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursor-follower"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo" data-magnetic>BN</a>
+            <div class="nav-pill">
+                <div class="nav-pill-highlight" id="nav-highlight"></div>
+                <ul class="nav-links">
+                    <li><a href="#about" data-magnetic>About</a></li>
+                    <li><a href="#projects" data-magnetic>Projects</a></li>
+                    <li><a href="#techstack" data-magnetic>Stack</a></li>
+                    <li><a href="#experience" data-magnetic>Experience</a></li>
+                    <li><a href="#connect" data-magnetic>Connect</a></li>
+                </ul>
+            </div>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-grid-pattern"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-greeting reveal-up">
+                    <span class="hero-dot"></span>
+                    <span>Available for opportunities</span>
+                </div>
+                <h1 class="hero-name reveal-up">
+                    <span class="name-line">Bhoomi</span>
+                    <span class="name-line">Nayak</span>
+                </h1>
+                <div class="hero-title reveal-up">
+                    <span class="title-static">I'm a </span>
+                    <span class="title-animated" id="title-animated">
+                        <span class="title-word active">AI Engineer</span>
+                        <span class="title-word">Backend Developer</span>
+                        <span class="title-word">Systems Builder</span>
+                    </span>
+                </div>
+                <p class="hero-description reveal-up">
+                    I build production AI systems and backend infrastructure that actually ships. 
+                    From agentic RAG assistants serving live ERPs to microservices with AI-driven 
+                    forecasting — I engineer things that work at scale.
+                </p>
+                <p class="hero-currently reveal-up">
+                    <span class="currently-dot"></span>
+                    Currently building agentic AI systems at M RANK
+                </p>
+                <div class="hero-cta reveal-up">
+                    <a href="#projects" class="btn btn-primary" data-magnetic>View Projects</a>
+                    <a href="#connect" class="btn btn-secondary" data-magnetic>Let's Talk</a>
+                </div>
+            </div>
+            <div class="hero-decorative">
+                <div class="hero-circle circle-1"></div>
+                <div class="hero-circle circle-2"></div>
+                <div class="hero-circle circle-3"></div>
+                <div class="hero-line line-1"></div>
+                <div class="hero-line line-2"></div>
+                <!-- Floating code symbols -->
+                <span class="hero-symbol sym-1">{ }</span>
+                <span class="hero-symbol sym-2">&lt;/&gt;</span>
+                <span class="hero-symbol sym-3">=&gt;</span>
+                <span class="hero-symbol sym-4">async</span>
+                <span class="hero-symbol sym-5">def</span>
+                <span class="hero-symbol sym-6">**</span>
+                <!-- Mini code block -->
+                <div class="hero-code-block">
+                    <div class="code-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <pre><code><span class="code-keyword">async def</span> <span class="code-func">build</span>():
+    agent = <span class="code-func">RAGAssistant</span>()
+    <span class="code-keyword">await</span> agent.ship()
+    <span class="code-comment"># production ready</span></code></pre>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-container">
+            <div class="section-label reveal-up">
+                <span class="label-number">01</span>
+                <span class="label-text">About Me</span>
+            </div>
+            <h2 class="section-heading reveal-up">Who I Am</h2>
+            <div class="about-content">
+                <div class="about-card reveal-up">
+                    <div class="about-card-inner">
+                    <div class="about-text">
+                            <p class="about-lead">
+                                I build backend systems and AI-powered applications that solve real-world problems.
+                            </p>
+                            <p class="about-body">
+                                Recently, I've worked on <span class="text-highlight">production ERP assistants</span>, 
+                                scalable microservices, and <span class="text-highlight">LLM-powered workflows</span>. 
+                                I enjoy turning complex ideas into reliable software, and outside of coding you'll 
+                                usually find me organizing startup events, leading tech communities, or exploring what's next in AI.
+                            </p>
+                        </div>
+                        <div class="about-facts">
+                            <div class="fact-chip">
+                                <span class="fact-dot"></span>
+                                <span>Bengaluru, India</span>
+                            </div>
+                            <div class="fact-chip">
+                                <span class="fact-dot"></span>
+                                <span>B.E. CSE, Sir MVIT</span>
+                            </div>
+                            <div class="fact-chip">
+                                <span class="fact-dot"></span>
+                                <span>Ex-Intern @ M RANK</span>
+                            </div>
+                            <div class="fact-chip">
+                                <span class="fact-dot"></span>
+                                <span>Production AI + Backend</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="section-container">
+            <div class="section-label reveal-up">
+                <span class="label-number">02</span>
+                <span class="label-text">Projects</span>
+            </div>
+            <h2 class="section-heading reveal-up">Things I've Built</h2>
+            <div class="projects-grid">
+                <!-- Project Card 1 -->
+                <div class="project-card" data-tilt data-accent="orange">
+                    <div class="project-card-inner">
+                        <div class="project-number">01</div>
+                        <h3 class="project-title">RokmixPro</h3>
+                        <p class="project-subtitle">Agentic RAG Assistant</p>
+                        <p class="project-description">
+                            AI assistant that lets users query enterprise ERP data across 8 domains in plain English with role-based access.
+                        </p>
+                        <div class="project-metrics">
+                            <span class="metric">8 Domains</span>
+                            <span class="metric">4 Companies</span>
+                            <span class="metric">Production</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">LangChain</span>
+                            <span class="tag">LangGraph</span>
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">MCP</span>
+                        </div>
+            
+                    </div>
+                </div>
+
+                <!-- Project Card 2 -->
+                <div class="project-card" data-tilt data-accent="wasabi">
+                    <div class="project-card-inner">
+                        <div class="project-number">02</div>
+                        <h3 class="project-title">NexusFlow</h3>
+                        <p class="project-subtitle">AI-Powered Inventory ERP</p>
+                        <p class="project-description">
+                            Microservices ERP with 6 services, AI demand forecasting, and event-driven auto-PO creation.
+                        </p>
+                        <div class="project-metrics">
+                            <span class="metric">6 Services</span>
+                            <span class="metric">0% Failure</span>
+                            <span class="metric">7ms p50</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">FastAPI</span>
+                            <span class="tag">React</span>
+                            <span class="tag">RabbitMQ</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <a href="https://github.com/BhoomiNayak/NexusFlow" class="project-link" data-magnetic>View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 3 -->
+                <div class="project-card" data-tilt data-accent="blue">
+                    <div class="project-card-inner">
+                        <div class="project-number">03</div>
+                        <h3 class="project-title">VectorDB Engine</h3>
+                        <p class="project-subtitle">Built in C++</p>
+                        <p class="project-description">
+                            Custom vector database with HNSW, KD-Tree, multi-threaded search, and a full RAG pipeline.
+                        </p>
+                        <div class="project-metrics">
+                            <span class="metric">11&mu;s Latency</span>
+                            <span class="metric">768D Embed</span>
+                            <span class="metric">3 Metrics</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">C++17</span>
+                            <span class="tag">HNSW</span>
+                            <span class="tag">KD-Tree</span>
+                            <span class="tag">Ollama</span>
+                        </div>
+                        <a href="https://github.com/BhoomiNayak/vector_db-engine" class="project-link" data-magnetic>View Project &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- Project Card 4 -->
+                <div class="project-card" data-tilt data-accent="sage">
+                    <div class="project-card-inner">
+                        <div class="project-number">04</div>
+                        <h3 class="project-title">Fake News Detection</h3>
+                        <p class="project-subtitle">ML Ensemble Classifier</p>
+                        <p class="project-description">
+                            Ensemble classifier with Logistic Regression + Random Forest, deployed as a real-time Streamlit app.
+                        </p>
+                        <div class="project-metrics">
+                            <span class="metric">94%+ Accuracy</span>
+                            <span class="metric">Real-time</span>
+                            <span class="metric">WELFake</span>
+                        </div>
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">TF-IDF</span>
+                            <span class="tag">Scikit-Learn</span>
+                            <span class="tag">Streamlit</span>
+                        </div>
+                        <a href="https://github.com/BhoomiNayak/fake_news_detector" class="project-link" data-magnetic>View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="techstack" id="techstack">
+        <div class="section-container">
+            <div class="section-label reveal-up">
+                <span class="label-number">03</span>
+                <span class="label-text">Tech Stack</span>
+            </div>
+            <h2 class="section-heading reveal-up">Tools I Work With</h2>
+            <div class="marquee-wrapper">
+                <div class="marquee-row" data-direction="left">
+                    <div class="marquee-content">
+                        <span class="marquee-item">Python</span>
+                        <span class="marquee-item">JavaScript</span>
+                        <span class="marquee-item">TypeScript</span>
+                        <span class="marquee-item">SQL</span>
+                        <span class="marquee-item">FastAPI</span>
+                        <span class="marquee-item">Node.js</span>
+                        <span class="marquee-item">Express</span>
+                        <span class="marquee-item">Python</span>
+                        <span class="marquee-item">JavaScript</span>
+                        <span class="marquee-item">TypeScript</span>
+                        <span class="marquee-item">SQL</span>
+                        <span class="marquee-item">FastAPI</span>
+                        <span class="marquee-item">Node.js</span>
+                        <span class="marquee-item">Express</span>
+                    </div>
+                </div>
+                <div class="marquee-row" data-direction="right">
+                    <div class="marquee-content">
+                        <span class="marquee-item accent">LangChain</span>
+                        <span class="marquee-item accent">LangGraph</span>
+                        <span class="marquee-item accent">RAG</span>
+                        <span class="marquee-item accent">Claude</span>
+                        <span class="marquee-item accent">GPT-4o</span>
+                        <span class="marquee-item accent">Scikit-Learn</span>
+                        <span class="marquee-item accent">Prophet</span>
+                        <span class="marquee-item accent">Pandas</span>
+                        <span class="marquee-item accent">LangChain</span>
+                        <span class="marquee-item accent">LangGraph</span>
+                        <span class="marquee-item accent">RAG</span>
+                        <span class="marquee-item accent">Claude</span>
+                        <span class="marquee-item accent">GPT-4o</span>
+                        <span class="marquee-item accent">Scikit-Learn</span>
+                        <span class="marquee-item accent">Prophet</span>
+                        <span class="marquee-item accent">Pandas</span>
+                    </div>
+                </div>
+                <div class="marquee-row" data-direction="left">
+                    <div class="marquee-content">
+                        <span class="marquee-item">React</span>
+                        <span class="marquee-item">HTML</span>
+                        <span class="marquee-item">CSS</span>
+                        <span class="marquee-item">PostgreSQL</span>
+                        <span class="marquee-item">MongoDB</span>
+                        <span class="marquee-item">Redis</span>
+                        <span class="marquee-item">React</span>
+                        <span class="marquee-item">HTML</span>
+                        <span class="marquee-item">CSS</span>
+                        <span class="marquee-item">PostgreSQL</span>
+                        <span class="marquee-item">MongoDB</span>
+                        <span class="marquee-item">Redis</span>
+                    </div>
+                </div>
+                <div class="marquee-row" data-direction="right">
+                    <div class="marquee-content">
+                        <span class="marquee-item accent">Docker</span>
+                        <span class="marquee-item accent">RabbitMQ</span>
+                        <span class="marquee-item accent">Git</span>
+                        <span class="marquee-item accent">Postman</span>
+                        <span class="marquee-item accent">Ollama</span>
+                        <span class="marquee-item accent">C++</span>
+                        <span class="marquee-item accent">REST APIs</span>
+                        <span class="marquee-item accent">Docker</span>
+                        <span class="marquee-item accent">RabbitMQ</span>
+                        <span class="marquee-item accent">Git</span>
+                        <span class="marquee-item accent">Postman</span>
+                        <span class="marquee-item accent">Ollama</span>
+                        <span class="marquee-item accent">C++</span>
+                        <span class="marquee-item accent">REST APIs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="section-container">
+            <div class="section-label reveal-up">
+                <span class="label-number">04</span>
+                <span class="label-text">Experience</span>
+            </div>
+            <h2 class="section-heading reveal-up">Where I've Been</h2>
+            <div class="timeline">
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Apr 2026 — Jun 2026</div>
+                        <h3 class="timeline-title">Software Developer Intern</h3>
+                        <p class="timeline-company">M RANK, Bengaluru</p>
+                        <p class="timeline-description">
+                            Built RokmixPro, an agentic RAG assistant that lets users query ERP data 
+                            across 8 business domains in natural language. Designed the full agentic workflow — 
+                            intent extraction via LLM, dynamic tool selection from an MCP registry, 
+                            execution against backend APIs, and natural language response generation. 
+                            Shipped to production serving 4 client companies.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2024 — Present</div>
+                        <h3 class="timeline-title">Events & Marketing Head</h3>
+                        <p class="timeline-company">E-Cell, Sir MVIT</p>
+                        <p class="timeline-description">
+                            Organized Startup Mela for 200+ participants. Owned branding, outreach, 
+                            and end-to-end execution for entrepreneurship events.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 — 2024</div>
+                        <h3 class="timeline-title">PR Head</h3>
+                        <p class="timeline-company">Team M.A.R.S</p>
+                        <p class="timeline-description">
+                            Managed sponsorships, PR, and branding for national Go-Kart competitions (HFKC, ISS).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Connect Section -->
+    <section class="connect" id="connect">
+        <div class="section-container">
+            <div class="section-label reveal-up">
+                <span class="label-number">05</span>
+                <span class="label-text">Connect</span>
+            </div>
+            <h2 class="connect-heading reveal-up">Let's build something <span>together.</span></h2>
+            <p class="connect-subtext reveal-up">
+                Got a project idea, internship opportunity, or just want to talk AI systems? 
+                I'm always up for a conversation.
+            </p>
+            <div class="connect-links reveal-up">
+                <a href="mailto:nayakbhoomi1704@gmail.com" class="connect-link" data-magnetic>
+                    <span class="connect-link-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                    </span>
+                    <span class="connect-link-label">Email</span>
+                </a>
+                <a href="https://www.linkedin.com/in/bhoomi-nayak/" class="connect-link" data-magnetic target="_blank">
+                    <span class="connect-link-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                    </span>
+                    <span class="connect-link-label">LinkedIn</span>
+                </a>
+                <a href="https://github.com/BhoomiNayak" class="connect-link" data-magnetic target="_blank">
+                    <span class="connect-link-icon">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2A10 10 0 002 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"/></svg>
+                    </span>
+                    <span class="connect-link-label">GitHub</span>
+                </a>
+            </div>
+
+            <!-- Contact Form (Formspree) -->
+            <form class="connect-form reveal-up" action="https://formspree.io/f/xjgdngzl" method="POST">
+                <div class="form-row">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <textarea name="message" placeholder="Your Message" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary form-submit" data-magnetic>Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-text">Built with too much coffee & GSAP</p>
+            <a href="#hero" class="footer-top" data-magnetic>&uarr; Back to top</a>
+            <p class="footer-year">&copy; 2026</p>
+        </div>
+    </footer>
+
+    <!-- Scripts (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    
+    <!-- Local Scripts -->
+    <script src="js/cursor.js"></script>
+    <script src="js/tilt.js"></script>
+    <script src="js/marquee.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
